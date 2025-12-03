@@ -1,0 +1,21 @@
+userName: jonathanpineda
+accessKey: Kcf
+framework: java
+app: bs://6b9fbae81a9c4002c04e447a584de721f8102812
+platforms:
+  - platformName: android
+    deviceName: Samsung Galaxy Tab S9
+    platformVersion: 13.0
+  - platformName: android
+    deviceName: Samsung Galaxy Tab A9 Plus
+    platformVersion: 14.0
+  - platformName: android
+    deviceName: Samsung Galaxy S23 Ultra
+    platformVersion: 13.0
+browserstackLocal: true
+buildName: zcil
+projectName: ZcilProject
+CUSTOM_TAG_1: "You can set a custom Build Tag here"
+# Use CUSTOM_TAG_<N> and set more build tags as you need.
+debug: true
+networkLogs: true

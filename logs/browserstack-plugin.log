@@ -1,0 +1,1151 @@
+16:27:45.947 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:27:45.947 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:27:53.612 [ApplicationImpl pooled thread 52] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:27:53.612 [ApplicationImpl pooled thread 52] INFO  com.browserstack.utils.Helpers - null
+16:27:53.616 [ApplicationImpl pooled thread 52] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:00:10.404 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:00:10.405 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:00:13.551 [ApplicationImpl pooled thread 111] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:00:13.551 [ApplicationImpl pooled thread 111] INFO  com.browserstack.utils.Helpers - null
+17:00:13.555 [ApplicationImpl pooled thread 111] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:00:44.041 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:00:44.042 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:00:45.976 [ApplicationImpl pooled thread 120] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:00:45.976 [ApplicationImpl pooled thread 120] INFO  com.browserstack.utils.Helpers - null
+17:00:45.978 [ApplicationImpl pooled thread 120] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:01:54.904 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:01:54.904 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:01:55.323 [ApplicationImpl pooled thread 126] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:01:55.323 [ApplicationImpl pooled thread 126] INFO  com.browserstack.utils.Helpers - null
+17:01:55.325 [ApplicationImpl pooled thread 126] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:03:00.541 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:03:00.542 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:03:01.732 [ApplicationImpl pooled thread 120] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:03:01.732 [ApplicationImpl pooled thread 120] INFO  com.browserstack.utils.Helpers - null
+17:03:01.735 [ApplicationImpl pooled thread 120] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:03:43.395 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:03:43.396 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:03:44.386 [ApplicationImpl pooled thread 124] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:03:44.386 [ApplicationImpl pooled thread 124] INFO  com.browserstack.utils.Helpers - null
+17:03:44.388 [ApplicationImpl pooled thread 124] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:04:42.916 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:04:42.917 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:04:43.310 [ApplicationImpl pooled thread 111] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:04:43.310 [ApplicationImpl pooled thread 111] INFO  com.browserstack.utils.Helpers - null
+17:04:43.312 [ApplicationImpl pooled thread 111] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:07:45.434 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:07:45.436 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:07:46.545 [ApplicationImpl pooled thread 129] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:07:46.546 [ApplicationImpl pooled thread 129] INFO  com.browserstack.utils.Helpers - null
+17:07:46.549 [ApplicationImpl pooled thread 129] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:08:48.091 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:08:48.092 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:08:49.318 [ApplicationImpl pooled thread 130] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:08:49.318 [ApplicationImpl pooled thread 130] INFO  com.browserstack.utils.Helpers - null
+17:08:49.319 [ApplicationImpl pooled thread 130] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:20:30.466 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:20:30.468 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:20:32.591 [ApplicationImpl pooled thread 141] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:20:32.591 [ApplicationImpl pooled thread 141] INFO  com.browserstack.utils.Helpers - null
+17:20:32.593 [ApplicationImpl pooled thread 141] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+09:38:36.119 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+09:38:36.120 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+09:38:41.676 [ApplicationImpl pooled thread 248] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+09:38:41.676 [ApplicationImpl pooled thread 248] INFO  com.browserstack.utils.Helpers - null
+09:38:41.680 [ApplicationImpl pooled thread 248] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+09:41:50.716 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+09:41:50.717 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+09:41:51.137 [ApplicationImpl pooled thread 249] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+09:41:51.138 [ApplicationImpl pooled thread 249] INFO  com.browserstack.utils.Helpers - null
+09:41:51.141 [ApplicationImpl pooled thread 249] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+09:42:39.574 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+09:42:39.574 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+09:42:43.188 [ApplicationImpl pooled thread 253] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+09:42:43.188 [ApplicationImpl pooled thread 253] INFO  com.browserstack.utils.Helpers - null
+09:42:43.193 [ApplicationImpl pooled thread 253] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+09:46:38.168 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+09:46:38.169 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+09:46:38.529 [ApplicationImpl pooled thread 258] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+09:46:38.529 [ApplicationImpl pooled thread 258] INFO  com.browserstack.utils.Helpers - null
+09:46:38.531 [ApplicationImpl pooled thread 258] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+10:28:48.240 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:28:48.240 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:28:51.922 [ApplicationImpl pooled thread 300] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:28:51.923 [ApplicationImpl pooled thread 300] INFO  com.browserstack.utils.Helpers - null
+10:28:51.927 [ApplicationImpl pooled thread 300] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+10:30:07.575 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:30:07.576 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:30:08.169 [ApplicationImpl pooled thread 302] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:30:08.169 [ApplicationImpl pooled thread 302] INFO  com.browserstack.utils.Helpers - null
+10:30:08.171 [ApplicationImpl pooled thread 302] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+10:30:53.582 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:30:53.583 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:30:55.795 [ApplicationImpl pooled thread 300] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:30:55.795 [ApplicationImpl pooled thread 300] INFO  com.browserstack.utils.Helpers - null
+10:30:55.797 [ApplicationImpl pooled thread 300] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+10:36:51.491 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:36:51.492 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:36:53.881 [ApplicationImpl pooled thread 284] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:36:53.881 [ApplicationImpl pooled thread 284] INFO  com.browserstack.utils.Helpers - null
+10:36:53.884 [ApplicationImpl pooled thread 284] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+10:48:26.242 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:48:26.242 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:48:28.219 [ApplicationImpl pooled thread 314] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:48:28.219 [ApplicationImpl pooled thread 314] INFO  com.browserstack.utils.Helpers - null
+10:48:28.222 [ApplicationImpl pooled thread 314] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+10:55:34.824 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:55:34.824 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:55:35.376 [ApplicationImpl pooled thread 315] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:55:35.377 [ApplicationImpl pooled thread 315] INFO  com.browserstack.utils.Helpers - null
+10:55:35.380 [ApplicationImpl pooled thread 315] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+10:57:22.477 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:57:22.478 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:57:23.124 [ApplicationImpl pooled thread 320] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:57:23.124 [ApplicationImpl pooled thread 320] INFO  com.browserstack.utils.Helpers - null
+10:57:23.129 [ApplicationImpl pooled thread 320] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+10:58:14.060 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:58:14.061 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:58:15.716 [ApplicationImpl pooled thread 315] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:58:15.717 [ApplicationImpl pooled thread 315] INFO  com.browserstack.utils.Helpers - null
+10:58:15.721 [ApplicationImpl pooled thread 315] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:00:59.039 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:00:59.040 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:00:59.457 [ApplicationImpl pooled thread 317] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:00:59.457 [ApplicationImpl pooled thread 317] INFO  com.browserstack.utils.Helpers - null
+11:00:59.460 [ApplicationImpl pooled thread 317] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:01:54.549 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:01:54.550 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:01:55.786 [ApplicationImpl pooled thread 315] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:01:55.786 [ApplicationImpl pooled thread 315] INFO  com.browserstack.utils.Helpers - null
+11:01:55.790 [ApplicationImpl pooled thread 315] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:03:05.194 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:03:05.195 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:03:07.692 [ApplicationImpl pooled thread 317] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:03:07.692 [ApplicationImpl pooled thread 317] INFO  com.browserstack.utils.Helpers - null
+11:03:07.694 [ApplicationImpl pooled thread 317] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:03:46.522 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:03:46.523 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:03:47.072 [ApplicationImpl pooled thread 325] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:03:47.073 [ApplicationImpl pooled thread 325] INFO  com.browserstack.utils.Helpers - null
+11:03:47.074 [ApplicationImpl pooled thread 325] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:04:34.073 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:04:34.074 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:04:35.366 [ApplicationImpl pooled thread 323] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:04:35.366 [ApplicationImpl pooled thread 323] INFO  com.browserstack.utils.Helpers - null
+11:04:35.367 [ApplicationImpl pooled thread 323] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:05:38.139 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:05:38.140 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:05:39.337 [ApplicationImpl pooled thread 326] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:05:39.337 [ApplicationImpl pooled thread 326] INFO  com.browserstack.utils.Helpers - null
+11:05:39.339 [ApplicationImpl pooled thread 326] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:06:29.173 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:06:29.174 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:06:31.460 [ApplicationImpl pooled thread 317] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:06:31.460 [ApplicationImpl pooled thread 317] INFO  com.browserstack.utils.Helpers - null
+11:06:31.462 [ApplicationImpl pooled thread 317] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:13:06.938 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:13:06.939 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:13:09.412 [ApplicationImpl pooled thread 331] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:13:09.412 [ApplicationImpl pooled thread 331] INFO  com.browserstack.utils.Helpers - null
+11:13:09.414 [ApplicationImpl pooled thread 331] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:14:01.011 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:14:01.011 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:14:04.044 [ApplicationImpl pooled thread 330] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:14:04.044 [ApplicationImpl pooled thread 330] INFO  com.browserstack.utils.Helpers - null
+11:14:04.047 [ApplicationImpl pooled thread 330] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:16:33.352 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:16:33.353 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:16:33.815 [ApplicationImpl pooled thread 338] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:16:33.816 [ApplicationImpl pooled thread 338] INFO  com.browserstack.utils.Helpers - null
+11:16:33.817 [ApplicationImpl pooled thread 338] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+16:20:53.355 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:20:53.356 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:21:03.758 [ApplicationImpl pooled thread 505] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:21:03.758 [ApplicationImpl pooled thread 505] INFO  com.browserstack.utils.Helpers - null
+16:21:03.763 [ApplicationImpl pooled thread 505] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:33:13.988 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:33:13.989 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:33:16.638 [ApplicationImpl pooled thread 573] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:33:16.638 [ApplicationImpl pooled thread 573] INFO  com.browserstack.utils.Helpers - null
+17:33:16.644 [ApplicationImpl pooled thread 573] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+10:38:12.604 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:38:12.605 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:38:25.397 [ApplicationImpl pooled thread 846] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:38:25.397 [ApplicationImpl pooled thread 846] INFO  com.browserstack.utils.Helpers - null
+10:38:25.398 [ApplicationImpl pooled thread 846] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:09:55.932 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:09:55.933 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:10:08.784 [ApplicationImpl pooled thread 930] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:10:08.785 [ApplicationImpl pooled thread 930] INFO  com.browserstack.utils.Helpers - null
+12:10:08.787 [ApplicationImpl pooled thread 930] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:56:23.409 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:56:23.410 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:56:27.043 [ApplicationImpl pooled thread 973] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:56:27.043 [ApplicationImpl pooled thread 973] INFO  com.browserstack.utils.Helpers - null
+12:56:27.045 [ApplicationImpl pooled thread 973] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:59:24.128 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:59:24.129 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:59:24.634 [ApplicationImpl pooled thread 975] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:59:24.634 [ApplicationImpl pooled thread 975] INFO  com.browserstack.utils.Helpers - null
+12:59:24.636 [ApplicationImpl pooled thread 975] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+15:43:53.793 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:43:53.794 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:45:11.627 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:45:11.628 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:45:14.412 [ApplicationImpl pooled thread 1060] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:45:14.413 [ApplicationImpl pooled thread 1060] INFO  com.browserstack.utils.Helpers - null
+15:45:14.414 [ApplicationImpl pooled thread 1060] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+15:48:55.039 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:48:55.040 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:48:55.722 [ApplicationImpl pooled thread 1064] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:48:55.722 [ApplicationImpl pooled thread 1064] INFO  com.browserstack.utils.Helpers - null
+15:48:55.725 [ApplicationImpl pooled thread 1064] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+15:53:31.383 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:53:31.384 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:53:32.067 [ApplicationImpl pooled thread 1073] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:53:32.068 [ApplicationImpl pooled thread 1073] INFO  com.browserstack.utils.Helpers - null
+15:53:32.076 [ApplicationImpl pooled thread 1073] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+16:06:11.467 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:06:11.469 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:06:16.316 [ApplicationImpl pooled thread 1] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:06:16.316 [ApplicationImpl pooled thread 1] INFO  com.browserstack.utils.Helpers - null
+16:06:16.320 [ApplicationImpl pooled thread 1] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+16:08:36.887 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:08:36.888 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:08:39.766 [ApplicationImpl pooled thread 22] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:08:39.766 [ApplicationImpl pooled thread 22] INFO  com.browserstack.utils.Helpers - null
+16:08:39.771 [ApplicationImpl pooled thread 22] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:06:24.669 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:06:24.670 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:06:30.736 [ApplicationImpl pooled thread 182] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:06:30.736 [ApplicationImpl pooled thread 182] INFO  com.browserstack.utils.Helpers - null
+11:06:30.739 [ApplicationImpl pooled thread 182] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:10:34.364 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:10:34.365 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:10:36.163 [ApplicationImpl pooled thread 197] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:10:36.163 [ApplicationImpl pooled thread 197] INFO  com.browserstack.utils.Helpers - null
+11:10:36.166 [ApplicationImpl pooled thread 197] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:16:29.800 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:16:29.801 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:16:32.181 [ApplicationImpl pooled thread 182] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:16:32.181 [ApplicationImpl pooled thread 182] INFO  com.browserstack.utils.Helpers - null
+11:16:32.188 [ApplicationImpl pooled thread 182] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:23:30.937 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:23:30.937 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:23:33.141 [ApplicationImpl pooled thread 205] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:23:33.141 [ApplicationImpl pooled thread 205] INFO  com.browserstack.utils.Helpers - null
+11:23:33.144 [ApplicationImpl pooled thread 205] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+11:24:47.712 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:24:47.713 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:27:22.732 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:27:22.733 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:27:24.897 [ApplicationImpl pooled thread 217] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:27:24.898 [ApplicationImpl pooled thread 217] INFO  com.browserstack.utils.Helpers - null
+11:27:24.902 [ApplicationImpl pooled thread 217] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:07:22.917 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:07:22.918 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:07:25.299 [ApplicationImpl pooled thread 219] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:07:25.300 [ApplicationImpl pooled thread 219] INFO  com.browserstack.utils.Helpers - null
+12:07:25.307 [ApplicationImpl pooled thread 219] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+13:21:08.040 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+13:21:08.042 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+13:21:08.954 [ApplicationImpl pooled thread 281] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+13:21:08.954 [ApplicationImpl pooled thread 281] INFO  com.browserstack.utils.Helpers - null
+13:21:08.957 [ApplicationImpl pooled thread 281] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+13:57:26.233 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+13:57:26.234 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+13:57:27.438 [ApplicationImpl pooled thread 316] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+13:57:27.438 [ApplicationImpl pooled thread 316] INFO  com.browserstack.utils.Helpers - null
+13:57:27.441 [ApplicationImpl pooled thread 316] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+16:07:23.156 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:07:23.157 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:07:26.228 [ApplicationImpl pooled thread 391] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:07:26.229 [ApplicationImpl pooled thread 391] INFO  com.browserstack.utils.Helpers - null
+16:07:26.230 [ApplicationImpl pooled thread 391] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+10:00:30.957 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:00:30.958 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:00:38.627 [ApplicationImpl pooled thread 716] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:00:38.627 [ApplicationImpl pooled thread 716] INFO  com.browserstack.utils.Helpers - null
+10:00:38.629 [ApplicationImpl pooled thread 716] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:25:11.844 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:25:11.845 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:25:29.175 [ApplicationImpl pooled thread 2420] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:25:29.175 [ApplicationImpl pooled thread 2420] INFO  com.browserstack.utils.Helpers - null
+12:25:29.177 [ApplicationImpl pooled thread 2420] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:20:28.043 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:20:28.046 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:20:39.626 [ApplicationImpl pooled thread 2606] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:20:39.626 [ApplicationImpl pooled thread 2606] INFO  com.browserstack.utils.Helpers - null
+17:20:39.628 [ApplicationImpl pooled thread 2606] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:24:08.959 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:24:08.960 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:24:11.003 [ApplicationImpl pooled thread 2612] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:24:11.003 [ApplicationImpl pooled thread 2612] INFO  com.browserstack.utils.Helpers - null
+17:24:11.006 [ApplicationImpl pooled thread 2612] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:26:48.628 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:26:48.629 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:26:50.839 [ApplicationImpl pooled thread 2612] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:26:50.839 [ApplicationImpl pooled thread 2612] INFO  com.browserstack.utils.Helpers - null
+17:26:50.843 [ApplicationImpl pooled thread 2612] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:35:39.640 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:35:39.641 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:35:40.332 [ApplicationImpl pooled thread 2624] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:35:40.333 [ApplicationImpl pooled thread 2624] INFO  com.browserstack.utils.Helpers - null
+17:35:40.339 [ApplicationImpl pooled thread 2624] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:47:45.267 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:47:45.268 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:47:46.659 [ApplicationImpl pooled thread 2632] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:47:46.659 [ApplicationImpl pooled thread 2632] INFO  com.browserstack.utils.Helpers - null
+17:47:46.662 [ApplicationImpl pooled thread 2632] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:50:23.879 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:50:23.880 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:50:26.572 [ApplicationImpl pooled thread 2640] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:50:26.572 [ApplicationImpl pooled thread 2640] INFO  com.browserstack.utils.Helpers - null
+17:50:26.574 [ApplicationImpl pooled thread 2640] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:51:52.094 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:51:52.095 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:51:52.533 [ApplicationImpl pooled thread 2632] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:51:52.533 [ApplicationImpl pooled thread 2632] INFO  com.browserstack.utils.Helpers - null
+17:51:52.535 [ApplicationImpl pooled thread 2632] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:55:04.850 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:55:04.850 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:55:05.260 [ApplicationImpl pooled thread 2632] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:55:05.261 [ApplicationImpl pooled thread 2632] INFO  com.browserstack.utils.Helpers - null
+17:55:05.264 [ApplicationImpl pooled thread 2632] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+18:02:05.577 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+18:02:05.578 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+18:02:08.177 [ApplicationImpl pooled thread 2640] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+18:02:08.177 [ApplicationImpl pooled thread 2640] INFO  com.browserstack.utils.Helpers - null
+18:02:08.178 [ApplicationImpl pooled thread 2640] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+18:11:28.882 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+18:11:28.883 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+18:11:31.015 [ApplicationImpl pooled thread 2658] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+18:11:31.015 [ApplicationImpl pooled thread 2658] INFO  com.browserstack.utils.Helpers - null
+18:11:31.018 [ApplicationImpl pooled thread 2658] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+18:16:03.684 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+18:16:03.686 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+18:16:06.163 [ApplicationImpl pooled thread 2658] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+18:16:06.164 [ApplicationImpl pooled thread 2658] INFO  com.browserstack.utils.Helpers - null
+18:16:06.165 [ApplicationImpl pooled thread 2658] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+19:00:50.418 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+19:00:50.419 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+19:00:53.440 [ApplicationImpl pooled thread 2684] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+19:00:53.440 [ApplicationImpl pooled thread 2684] INFO  com.browserstack.utils.Helpers - null
+19:00:53.443 [ApplicationImpl pooled thread 2684] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+19:03:25.618 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+19:03:25.620 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+19:03:27.091 [ApplicationImpl pooled thread 2699] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+19:03:27.092 [ApplicationImpl pooled thread 2699] INFO  com.browserstack.utils.Helpers - null
+19:03:27.098 [ApplicationImpl pooled thread 2699] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+19:05:28.062 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+19:05:28.063 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+19:05:28.573 [ApplicationImpl pooled thread 2693] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+19:05:28.573 [ApplicationImpl pooled thread 2693] INFO  com.browserstack.utils.Helpers - null
+19:05:28.574 [ApplicationImpl pooled thread 2693] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+19:07:34.721 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+19:07:34.722 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+19:07:35.552 [ApplicationImpl pooled thread 2702] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+19:07:35.552 [ApplicationImpl pooled thread 2702] INFO  com.browserstack.utils.Helpers - null
+19:07:35.557 [ApplicationImpl pooled thread 2702] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+19:11:46.036 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+19:11:46.039 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+19:11:47.212 [ApplicationImpl pooled thread 5] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+19:11:47.212 [ApplicationImpl pooled thread 5] INFO  com.browserstack.utils.Helpers - null
+19:11:47.214 [ApplicationImpl pooled thread 5] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+19:15:26.295 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+19:15:26.296 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+19:15:29.594 [ApplicationImpl pooled thread 21] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+19:15:29.594 [ApplicationImpl pooled thread 21] INFO  com.browserstack.utils.Helpers - null
+19:15:29.603 [ApplicationImpl pooled thread 21] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+19:24:06.625 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+19:24:06.625 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+19:24:08.522 [ApplicationImpl pooled thread 33] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+19:24:08.522 [ApplicationImpl pooled thread 33] INFO  com.browserstack.utils.Helpers - null
+19:24:08.526 [ApplicationImpl pooled thread 33] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+09:19:42.701 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+09:19:42.702 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+09:19:52.556 [ApplicationImpl pooled thread 392] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+09:19:52.557 [ApplicationImpl pooled thread 392] INFO  com.browserstack.utils.Helpers - null
+09:19:52.560 [ApplicationImpl pooled thread 392] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+09:48:32.152 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+09:48:32.153 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+09:48:33.036 [ApplicationImpl pooled thread 410] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+09:48:33.036 [ApplicationImpl pooled thread 410] INFO  com.browserstack.utils.Helpers - null
+09:48:33.041 [ApplicationImpl pooled thread 410] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+10:11:43.723 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:11:43.724 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:11:47.866 [ApplicationImpl pooled thread 431] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:11:47.866 [ApplicationImpl pooled thread 431] INFO  com.browserstack.utils.Helpers - null
+10:11:47.868 [ApplicationImpl pooled thread 431] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:10:10.881 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:10:10.883 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:10:15.286 [ApplicationImpl pooled thread 491] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:10:15.287 [ApplicationImpl pooled thread 491] INFO  com.browserstack.utils.Helpers - null
+12:10:15.289 [ApplicationImpl pooled thread 491] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:20:24.207 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:20:24.208 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:20:26.600 [ApplicationImpl pooled thread 506] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:20:26.600 [ApplicationImpl pooled thread 506] INFO  com.browserstack.utils.Helpers - null
+12:20:26.601 [ApplicationImpl pooled thread 506] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:24:36.072 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:24:36.072 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:24:37.637 [ApplicationImpl pooled thread 509] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:24:37.637 [ApplicationImpl pooled thread 509] INFO  com.browserstack.utils.Helpers - null
+12:24:37.640 [ApplicationImpl pooled thread 509] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:38:47.196 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:38:47.198 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:38:53.380 [ApplicationImpl pooled thread 520] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:38:53.380 [ApplicationImpl pooled thread 520] INFO  com.browserstack.utils.Helpers - null
+12:38:53.383 [ApplicationImpl pooled thread 520] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:40:47.299 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:40:47.300 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:40:47.757 [ApplicationImpl pooled thread 524] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:40:47.758 [ApplicationImpl pooled thread 524] INFO  com.browserstack.utils.Helpers - null
+12:40:47.760 [ApplicationImpl pooled thread 524] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:42:24.638 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:42:24.638 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:42:26.267 [ApplicationImpl pooled thread 524] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:42:26.267 [ApplicationImpl pooled thread 524] INFO  com.browserstack.utils.Helpers - null
+12:42:26.273 [ApplicationImpl pooled thread 524] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+15:28:25.363 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:28:25.364 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:28:26.973 [ApplicationImpl pooled thread 598] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:28:26.973 [ApplicationImpl pooled thread 598] INFO  com.browserstack.utils.Helpers - null
+15:28:26.978 [ApplicationImpl pooled thread 598] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:37:07.752 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:37:07.753 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:37:21.882 [ApplicationImpl pooled thread 1557] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:37:21.882 [ApplicationImpl pooled thread 1557] INFO  com.browserstack.utils.Helpers - null
+12:37:21.891 [ApplicationImpl pooled thread 1557] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+12:39:44.362 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:39:44.363 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:39:48.936 [ApplicationImpl pooled thread 1554] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:39:48.936 [ApplicationImpl pooled thread 1554] INFO  com.browserstack.utils.Helpers - null
+12:39:48.938 [ApplicationImpl pooled thread 1554] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:40:22.393 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:40:22.394 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:40:25.749 [ApplicationImpl pooled thread 1732] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:40:25.750 [ApplicationImpl pooled thread 1732] INFO  com.browserstack.utils.Helpers - null
+17:40:25.753 [ApplicationImpl pooled thread 1732] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:11:20.881 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:11:20.881 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:11:25.165 [ApplicationImpl pooled thread 44] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:11:25.165 [ApplicationImpl pooled thread 44] INFO  com.browserstack.utils.Helpers - null
+17:11:25.168 [ApplicationImpl pooled thread 44] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:12:47.077 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:12:47.078 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:12:48.032 [ApplicationImpl pooled thread 41] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:12:48.033 [ApplicationImpl pooled thread 41] INFO  com.browserstack.utils.Helpers - null
+17:12:48.036 [ApplicationImpl pooled thread 41] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:30:41.163 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:30:41.163 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:30:44.292 [ApplicationImpl pooled thread 53] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:30:44.292 [ApplicationImpl pooled thread 53] INFO  com.browserstack.utils.Helpers - null
+17:30:44.293 [ApplicationImpl pooled thread 53] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+17:31:02.075 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:31:02.076 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:31:02.369 [ApplicationImpl pooled thread 52] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:31:02.369 [ApplicationImpl pooled thread 52] INFO  com.browserstack.utils.Helpers - null
+17:31:02.370 [ApplicationImpl pooled thread 52] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+13:05:09.202 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+13:05:09.202 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+13:05:13.369 [ApplicationImpl pooled thread 178] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+13:05:13.369 [ApplicationImpl pooled thread 178] INFO  com.browserstack.utils.Helpers - null
+13:05:13.371 [ApplicationImpl pooled thread 178] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+13:11:11.809 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+13:11:11.810 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+13:11:14.678 [ApplicationImpl pooled thread 197] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+13:11:14.679 [ApplicationImpl pooled thread 197] INFO  com.browserstack.utils.Helpers - null
+13:11:14.680 [ApplicationImpl pooled thread 197] INFO  c.b.l.BrowserStackRunExtension - Agent path: null
+18:16:20.577 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+18:16:20.577 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+18:16:21.761 [ApplicationImpl pooled thread 366] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+18:16:21.762 [ApplicationImpl pooled thread 366] INFO  com.browserstack.utils.Helpers - null
+18:16:21.765 [ApplicationImpl pooled thread 366] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+18:16:21.765 [ApplicationImpl pooled thread 366] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+18:16:21.765 [ApplicationImpl pooled thread 366] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+18:17:01.391 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+18:17:01.392 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+18:17:01.717 [ApplicationImpl pooled thread 362] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+18:17:01.717 [ApplicationImpl pooled thread 362] INFO  com.browserstack.utils.Helpers - null
+18:17:01.720 [ApplicationImpl pooled thread 362] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+18:17:01.720 [ApplicationImpl pooled thread 362] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+18:17:01.720 [ApplicationImpl pooled thread 362] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+09:50:25.284 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+09:50:25.285 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+09:50:27.151 [ApplicationImpl pooled thread 420] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+09:50:27.151 [ApplicationImpl pooled thread 420] INFO  com.browserstack.utils.Helpers - null
+09:50:27.152 [ApplicationImpl pooled thread 420] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+09:50:27.152 [ApplicationImpl pooled thread 420] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+09:50:27.152 [ApplicationImpl pooled thread 420] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+09:53:53.566 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+09:53:53.566 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+09:53:56.381 [ApplicationImpl pooled thread 424] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+09:53:56.381 [ApplicationImpl pooled thread 424] INFO  com.browserstack.utils.Helpers - null
+09:53:56.383 [ApplicationImpl pooled thread 424] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+09:53:56.383 [ApplicationImpl pooled thread 424] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+09:53:56.383 [ApplicationImpl pooled thread 424] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+09:54:31.611 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+09:54:31.612 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+09:54:32.819 [ApplicationImpl pooled thread 427] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+09:54:32.819 [ApplicationImpl pooled thread 427] INFO  com.browserstack.utils.Helpers - null
+09:54:32.820 [ApplicationImpl pooled thread 427] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+09:54:32.821 [ApplicationImpl pooled thread 427] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+09:54:32.821 [ApplicationImpl pooled thread 427] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+09:59:39.566 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+09:59:39.566 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+09:59:41.280 [ApplicationImpl pooled thread 429] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+09:59:41.281 [ApplicationImpl pooled thread 429] INFO  com.browserstack.utils.Helpers - null
+09:59:41.282 [ApplicationImpl pooled thread 429] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+09:59:41.282 [ApplicationImpl pooled thread 429] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+09:59:41.282 [ApplicationImpl pooled thread 429] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+10:07:29.035 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:07:29.035 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:07:30.349 [ApplicationImpl pooled thread 436] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:07:30.349 [ApplicationImpl pooled thread 436] INFO  com.browserstack.utils.Helpers - null
+10:07:30.351 [ApplicationImpl pooled thread 436] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:07:30.351 [ApplicationImpl pooled thread 436] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:07:30.351 [ApplicationImpl pooled thread 436] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+10:23:24.385 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:23:24.385 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:23:25.829 [ApplicationImpl pooled thread 444] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:23:25.830 [ApplicationImpl pooled thread 444] INFO  com.browserstack.utils.Helpers - null
+10:23:25.832 [ApplicationImpl pooled thread 444] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:23:25.833 [ApplicationImpl pooled thread 444] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:23:25.833 [ApplicationImpl pooled thread 444] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+10:24:05.035 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:24:05.035 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:24:07.386 [ApplicationImpl pooled thread 444] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:24:07.386 [ApplicationImpl pooled thread 444] INFO  com.browserstack.utils.Helpers - null
+10:24:07.387 [ApplicationImpl pooled thread 444] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:24:07.387 [ApplicationImpl pooled thread 444] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:24:07.387 [ApplicationImpl pooled thread 444] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+10:26:31.909 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:26:31.909 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:26:32.896 [ApplicationImpl pooled thread 447] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:26:32.896 [ApplicationImpl pooled thread 447] INFO  com.browserstack.utils.Helpers - null
+10:26:32.897 [ApplicationImpl pooled thread 447] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:26:32.897 [ApplicationImpl pooled thread 447] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:26:32.897 [ApplicationImpl pooled thread 447] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+11:55:08.054 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:55:08.054 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:55:10.490 [ApplicationImpl pooled thread 492] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:55:10.491 [ApplicationImpl pooled thread 492] INFO  com.browserstack.utils.Helpers - null
+11:55:10.496 [ApplicationImpl pooled thread 492] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:55:10.496 [ApplicationImpl pooled thread 492] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:55:10.496 [ApplicationImpl pooled thread 492] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+11:57:13.818 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:57:13.818 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:57:14.166 [ApplicationImpl pooled thread 495] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:57:14.167 [ApplicationImpl pooled thread 495] INFO  com.browserstack.utils.Helpers - null
+11:57:14.172 [ApplicationImpl pooled thread 495] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:57:14.172 [ApplicationImpl pooled thread 495] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:57:14.172 [ApplicationImpl pooled thread 495] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+11:57:54.778 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:57:54.778 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:57:55.426 [ApplicationImpl pooled thread 496] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:57:55.426 [ApplicationImpl pooled thread 496] INFO  com.browserstack.utils.Helpers - null
+11:57:55.426 [ApplicationImpl pooled thread 496] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:57:55.426 [ApplicationImpl pooled thread 496] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:57:55.426 [ApplicationImpl pooled thread 496] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:05:58.627 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:05:58.627 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:05:59.454 [ApplicationImpl pooled thread 497] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:05:59.454 [ApplicationImpl pooled thread 497] INFO  com.browserstack.utils.Helpers - null
+12:05:59.457 [ApplicationImpl pooled thread 497] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:05:59.457 [ApplicationImpl pooled thread 497] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:05:59.457 [ApplicationImpl pooled thread 497] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:10:14.985 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:10:14.985 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:10:16.708 [ApplicationImpl pooled thread 504] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:10:16.708 [ApplicationImpl pooled thread 504] INFO  com.browserstack.utils.Helpers - null
+12:10:16.712 [ApplicationImpl pooled thread 504] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:10:16.712 [ApplicationImpl pooled thread 504] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:10:16.712 [ApplicationImpl pooled thread 504] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:11:20.898 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:11:20.899 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:11:23.448 [ApplicationImpl pooled thread 502] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:11:23.448 [ApplicationImpl pooled thread 502] INFO  com.browserstack.utils.Helpers - null
+12:11:23.452 [ApplicationImpl pooled thread 502] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:11:23.452 [ApplicationImpl pooled thread 502] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:11:23.452 [ApplicationImpl pooled thread 502] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:13:03.914 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:13:03.915 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:13:06.099 [ApplicationImpl pooled thread 503] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:13:06.099 [ApplicationImpl pooled thread 503] INFO  com.browserstack.utils.Helpers - null
+12:13:06.106 [ApplicationImpl pooled thread 503] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:13:06.106 [ApplicationImpl pooled thread 503] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:13:06.107 [ApplicationImpl pooled thread 503] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:31:38.211 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:31:38.211 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:31:41.026 [ApplicationImpl pooled thread 516] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:31:41.026 [ApplicationImpl pooled thread 516] INFO  com.browserstack.utils.Helpers - null
+12:31:41.027 [ApplicationImpl pooled thread 516] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:31:41.027 [ApplicationImpl pooled thread 516] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:31:41.027 [ApplicationImpl pooled thread 516] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:33:39.845 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:33:39.846 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:33:40.777 [ApplicationImpl pooled thread 520] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:33:40.777 [ApplicationImpl pooled thread 520] INFO  com.browserstack.utils.Helpers - null
+12:33:40.778 [ApplicationImpl pooled thread 520] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:33:40.778 [ApplicationImpl pooled thread 520] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:33:40.778 [ApplicationImpl pooled thread 520] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:34:53.377 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:34:53.378 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:34:54.711 [ApplicationImpl pooled thread 518] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:34:54.711 [ApplicationImpl pooled thread 518] INFO  com.browserstack.utils.Helpers - null
+12:34:54.716 [ApplicationImpl pooled thread 518] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:34:54.716 [ApplicationImpl pooled thread 518] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:34:54.717 [ApplicationImpl pooled thread 518] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:47:30.881 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:47:30.881 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:47:33.065 [ApplicationImpl pooled thread 527] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:47:33.065 [ApplicationImpl pooled thread 527] INFO  com.browserstack.utils.Helpers - null
+12:47:33.066 [ApplicationImpl pooled thread 527] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:47:33.066 [ApplicationImpl pooled thread 527] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:47:33.066 [ApplicationImpl pooled thread 527] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+14:46:56.994 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+14:46:56.995 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+14:47:00.019 [ApplicationImpl pooled thread 545] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+14:47:00.019 [ApplicationImpl pooled thread 545] INFO  com.browserstack.utils.Helpers - null
+14:47:00.022 [ApplicationImpl pooled thread 545] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+14:47:00.022 [ApplicationImpl pooled thread 545] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+14:47:00.022 [ApplicationImpl pooled thread 545] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+14:48:52.174 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+14:48:52.174 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+14:51:53.535 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+14:51:53.536 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+14:51:54.974 [ApplicationImpl pooled thread 547] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+14:51:54.974 [ApplicationImpl pooled thread 547] INFO  com.browserstack.utils.Helpers - null
+14:51:54.975 [ApplicationImpl pooled thread 547] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+14:51:54.975 [ApplicationImpl pooled thread 547] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+14:51:54.975 [ApplicationImpl pooled thread 547] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+14:53:51.853 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+14:53:51.853 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+14:53:52.726 [ApplicationImpl pooled thread 559] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+14:53:52.726 [ApplicationImpl pooled thread 559] INFO  com.browserstack.utils.Helpers - null
+14:53:52.728 [ApplicationImpl pooled thread 559] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+14:53:52.728 [ApplicationImpl pooled thread 559] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+14:53:52.728 [ApplicationImpl pooled thread 559] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+15:09:18.771 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:09:18.772 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:09:22.456 [ApplicationImpl pooled thread 536] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:09:22.457 [ApplicationImpl pooled thread 536] INFO  com.browserstack.utils.Helpers - null
+15:09:22.459 [ApplicationImpl pooled thread 536] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:09:22.459 [ApplicationImpl pooled thread 536] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:09:22.459 [ApplicationImpl pooled thread 536] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+15:10:07.592 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:10:07.593 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:10:08.655 [ApplicationImpl pooled thread 536] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:10:08.655 [ApplicationImpl pooled thread 536] INFO  com.browserstack.utils.Helpers - null
+15:10:08.658 [ApplicationImpl pooled thread 536] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:10:08.658 [ApplicationImpl pooled thread 536] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:10:08.658 [ApplicationImpl pooled thread 536] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+15:10:55.422 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:10:55.423 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:10:57.148 [ApplicationImpl pooled thread 564] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:10:57.148 [ApplicationImpl pooled thread 564] INFO  com.browserstack.utils.Helpers - null
+15:10:57.153 [ApplicationImpl pooled thread 564] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:10:57.153 [ApplicationImpl pooled thread 564] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:10:57.153 [ApplicationImpl pooled thread 564] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+15:13:46.846 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:13:46.846 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:13:48.969 [ApplicationImpl pooled thread 564] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:13:48.969 [ApplicationImpl pooled thread 564] INFO  com.browserstack.utils.Helpers - null
+15:13:48.970 [ApplicationImpl pooled thread 564] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:13:48.970 [ApplicationImpl pooled thread 564] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:13:48.970 [ApplicationImpl pooled thread 564] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+11:27:43.831 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:27:43.833 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:28:32.662 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:28:32.662 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:28:52.320 [ApplicationImpl pooled thread 630] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:28:52.320 [ApplicationImpl pooled thread 630] INFO  com.browserstack.utils.Helpers - null
+11:28:52.321 [ApplicationImpl pooled thread 630] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:28:52.321 [ApplicationImpl pooled thread 630] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:28:52.321 [ApplicationImpl pooled thread 630] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+11:41:59.221 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:41:59.222 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:42:01.652 [ApplicationImpl pooled thread 641] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:42:01.652 [ApplicationImpl pooled thread 641] INFO  com.browserstack.utils.Helpers - null
+11:42:01.652 [ApplicationImpl pooled thread 641] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:42:01.652 [ApplicationImpl pooled thread 641] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:42:01.652 [ApplicationImpl pooled thread 641] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+11:47:33.891 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:47:33.892 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:47:35.486 [ApplicationImpl pooled thread 646] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:47:35.486 [ApplicationImpl pooled thread 646] INFO  com.browserstack.utils.Helpers - null
+11:47:35.495 [ApplicationImpl pooled thread 646] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:47:35.495 [ApplicationImpl pooled thread 646] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:47:35.495 [ApplicationImpl pooled thread 646] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+11:59:24.169 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:59:24.176 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:59:40.983 [ApplicationImpl pooled thread 650] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:59:40.994 [ApplicationImpl pooled thread 650] INFO  com.browserstack.utils.Helpers - null
+11:59:41.029 [ApplicationImpl pooled thread 650] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:59:41.029 [ApplicationImpl pooled thread 650] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+11:59:41.029 [ApplicationImpl pooled thread 650] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:23:35.015 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:23:35.019 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:23:39.070 [ApplicationImpl pooled thread 668] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:23:39.071 [ApplicationImpl pooled thread 668] INFO  com.browserstack.utils.Helpers - null
+12:23:39.075 [ApplicationImpl pooled thread 668] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:23:39.075 [ApplicationImpl pooled thread 668] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:23:39.075 [ApplicationImpl pooled thread 668] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:24:38.799 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:24:38.799 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:24:42.217 [ApplicationImpl pooled thread 666] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:24:42.217 [ApplicationImpl pooled thread 666] INFO  com.browserstack.utils.Helpers - null
+12:24:42.218 [ApplicationImpl pooled thread 666] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:24:42.219 [ApplicationImpl pooled thread 666] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:24:42.219 [ApplicationImpl pooled thread 666] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:29:37.357 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:29:37.358 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:29:39.405 [ApplicationImpl pooled thread 675] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:29:39.405 [ApplicationImpl pooled thread 675] INFO  com.browserstack.utils.Helpers - null
+12:29:39.408 [ApplicationImpl pooled thread 675] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:29:39.408 [ApplicationImpl pooled thread 675] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+12:29:39.408 [ApplicationImpl pooled thread 675] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+09:37:32.093 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+09:37:32.094 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+09:38:01.299 [ApplicationImpl pooled thread 966] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+09:38:01.299 [ApplicationImpl pooled thread 966] INFO  com.browserstack.utils.Helpers - null
+09:38:01.300 [ApplicationImpl pooled thread 966] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+09:38:01.300 [ApplicationImpl pooled thread 966] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+09:38:01.300 [ApplicationImpl pooled thread 966] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+10:23:36.045 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:23:36.046 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:23:37.522 [ApplicationImpl pooled thread 983] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:23:37.523 [ApplicationImpl pooled thread 983] INFO  com.browserstack.utils.Helpers - null
+10:23:37.529 [ApplicationImpl pooled thread 983] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:23:37.529 [ApplicationImpl pooled thread 983] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:23:37.529 [ApplicationImpl pooled thread 983] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+10:24:27.954 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:24:27.954 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:24:31.974 [ApplicationImpl pooled thread 970] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:24:31.974 [ApplicationImpl pooled thread 970] INFO  com.browserstack.utils.Helpers - null
+10:24:31.976 [ApplicationImpl pooled thread 970] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:24:31.976 [ApplicationImpl pooled thread 970] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:24:31.976 [ApplicationImpl pooled thread 970] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+10:28:09.636 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:28:09.637 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:28:11.039 [ApplicationImpl pooled thread 986] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:28:11.039 [ApplicationImpl pooled thread 986] INFO  com.browserstack.utils.Helpers - null
+10:28:11.074 [ApplicationImpl pooled thread 986] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:28:11.074 [ApplicationImpl pooled thread 986] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:28:11.074 [ApplicationImpl pooled thread 986] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+10:29:34.988 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:29:34.988 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:29:36.085 [ApplicationImpl pooled thread 983] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:29:36.085 [ApplicationImpl pooled thread 983] INFO  com.browserstack.utils.Helpers - null
+10:29:36.085 [ApplicationImpl pooled thread 983] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:29:36.085 [ApplicationImpl pooled thread 983] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+10:29:36.086 [ApplicationImpl pooled thread 983] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+15:09:39.645 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:09:39.647 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:09:43.553 [ApplicationImpl pooled thread 1055] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:09:43.553 [ApplicationImpl pooled thread 1055] INFO  com.browserstack.utils.Helpers - null
+15:09:43.555 [ApplicationImpl pooled thread 1055] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:09:43.556 [ApplicationImpl pooled thread 1055] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:09:43.556 [ApplicationImpl pooled thread 1055] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+15:10:56.482 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:10:56.482 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:10:59.250 [ApplicationImpl pooled thread 1062] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:10:59.250 [ApplicationImpl pooled thread 1062] INFO  com.browserstack.utils.Helpers - null
+15:10:59.254 [ApplicationImpl pooled thread 1062] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:10:59.254 [ApplicationImpl pooled thread 1062] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:10:59.254 [ApplicationImpl pooled thread 1062] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+15:11:37.892 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:11:37.893 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:11:38.936 [ApplicationImpl pooled thread 1053] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:11:38.936 [ApplicationImpl pooled thread 1053] INFO  com.browserstack.utils.Helpers - null
+15:11:38.939 [ApplicationImpl pooled thread 1053] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:11:38.939 [ApplicationImpl pooled thread 1053] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.31.0/11755aa1bd4c4f82f6bc7949d84a18c8540ae827/browserstack-java-sdk-1.31.0.jar
+15:11:38.939 [ApplicationImpl pooled thread 1053] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+10:44:55.499 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:44:55.500 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:15:11.117 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:15:11.117 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:15:13.533 [ApplicationImpl pooled thread 1355] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:15:13.533 [ApplicationImpl pooled thread 1355] INFO  com.browserstack.utils.Helpers - null
+11:15:13.534 [ApplicationImpl pooled thread 1355] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+11:15:13.534 [ApplicationImpl pooled thread 1355] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+11:15:13.534 [ApplicationImpl pooled thread 1355] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+11:23:31.176 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+11:23:31.176 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+11:23:34.505 [ApplicationImpl pooled thread 1364] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+11:23:34.506 [ApplicationImpl pooled thread 1364] INFO  com.browserstack.utils.Helpers - null
+11:23:34.508 [ApplicationImpl pooled thread 1364] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+11:23:34.508 [ApplicationImpl pooled thread 1364] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+11:23:34.508 [ApplicationImpl pooled thread 1364] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:20:18.891 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:20:18.891 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:20:22.542 [ApplicationImpl pooled thread 1391] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:20:22.542 [ApplicationImpl pooled thread 1391] INFO  com.browserstack.utils.Helpers - null
+12:20:22.552 [ApplicationImpl pooled thread 1391] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:20:22.552 [ApplicationImpl pooled thread 1391] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:20:22.552 [ApplicationImpl pooled thread 1391] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:33:30.636 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:33:30.636 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:33:33.343 [ApplicationImpl pooled thread 1407] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:33:33.343 [ApplicationImpl pooled thread 1407] INFO  com.browserstack.utils.Helpers - null
+12:33:33.401 [ApplicationImpl pooled thread 1407] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:33:33.401 [ApplicationImpl pooled thread 1407] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:33:33.401 [ApplicationImpl pooled thread 1407] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:36:33.158 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:36:33.158 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:36:35.030 [ApplicationImpl pooled thread 1416] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:36:35.031 [ApplicationImpl pooled thread 1416] INFO  com.browserstack.utils.Helpers - null
+12:36:35.032 [ApplicationImpl pooled thread 1416] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:36:35.032 [ApplicationImpl pooled thread 1416] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:36:35.032 [ApplicationImpl pooled thread 1416] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:37:33.381 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:37:33.382 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:37:36.334 [ApplicationImpl pooled thread 1419] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:37:36.334 [ApplicationImpl pooled thread 1419] INFO  com.browserstack.utils.Helpers - null
+12:37:36.335 [ApplicationImpl pooled thread 1419] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:37:36.335 [ApplicationImpl pooled thread 1419] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:37:36.335 [ApplicationImpl pooled thread 1419] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:43:47.342 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:43:47.342 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:43:48.381 [ApplicationImpl pooled thread 1426] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:43:48.381 [ApplicationImpl pooled thread 1426] INFO  com.browserstack.utils.Helpers - null
+12:43:48.384 [ApplicationImpl pooled thread 1426] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:43:48.384 [ApplicationImpl pooled thread 1426] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:43:48.384 [ApplicationImpl pooled thread 1426] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:46:31.000 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:46:31.000 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:46:33.308 [ApplicationImpl pooled thread 1417] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:46:33.308 [ApplicationImpl pooled thread 1417] INFO  com.browserstack.utils.Helpers - null
+12:46:33.309 [ApplicationImpl pooled thread 1417] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:46:33.309 [ApplicationImpl pooled thread 1417] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:46:33.309 [ApplicationImpl pooled thread 1417] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:50:12.773 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:50:12.773 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:50:15.113 [ApplicationImpl pooled thread 1417] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:50:15.113 [ApplicationImpl pooled thread 1417] INFO  com.browserstack.utils.Helpers - null
+12:50:15.116 [ApplicationImpl pooled thread 1417] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:50:15.117 [ApplicationImpl pooled thread 1417] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:50:15.117 [ApplicationImpl pooled thread 1417] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:53:19.765 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:53:19.765 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:53:21.788 [ApplicationImpl pooled thread 1425] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:53:21.788 [ApplicationImpl pooled thread 1425] INFO  com.browserstack.utils.Helpers - null
+12:53:21.790 [ApplicationImpl pooled thread 1425] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:53:21.790 [ApplicationImpl pooled thread 1425] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:53:21.790 [ApplicationImpl pooled thread 1425] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:55:28.534 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:55:28.534 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:55:30.990 [ApplicationImpl pooled thread 1428] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:55:30.990 [ApplicationImpl pooled thread 1428] INFO  com.browserstack.utils.Helpers - null
+12:55:30.992 [ApplicationImpl pooled thread 1428] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:55:30.992 [ApplicationImpl pooled thread 1428] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:55:30.992 [ApplicationImpl pooled thread 1428] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:16:05.363 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:16:05.364 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:16:08.107 [ApplicationImpl pooled thread 1502] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:16:08.108 [ApplicationImpl pooled thread 1502] INFO  com.browserstack.utils.Helpers - null
+16:16:08.110 [ApplicationImpl pooled thread 1502] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:16:08.110 [ApplicationImpl pooled thread 1502] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:16:08.110 [ApplicationImpl pooled thread 1502] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:17:19.530 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:17:19.531 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:17:21.767 [ApplicationImpl pooled thread 1502] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:17:21.767 [ApplicationImpl pooled thread 1502] INFO  com.browserstack.utils.Helpers - null
+16:17:21.774 [ApplicationImpl pooled thread 1502] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:17:21.774 [ApplicationImpl pooled thread 1502] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:17:21.774 [ApplicationImpl pooled thread 1502] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:19:18.885 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:19:18.887 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:19:20.650 [ApplicationImpl pooled thread 1502] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:19:20.650 [ApplicationImpl pooled thread 1502] INFO  com.browserstack.utils.Helpers - null
+16:19:20.653 [ApplicationImpl pooled thread 1502] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:19:20.653 [ApplicationImpl pooled thread 1502] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:19:20.653 [ApplicationImpl pooled thread 1502] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:22:59.138 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:22:59.138 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:23:01.653 [ApplicationImpl pooled thread 1516] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:23:01.654 [ApplicationImpl pooled thread 1516] INFO  com.browserstack.utils.Helpers - null
+16:23:01.656 [ApplicationImpl pooled thread 1516] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:23:01.656 [ApplicationImpl pooled thread 1516] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:23:01.656 [ApplicationImpl pooled thread 1516] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:24:22.635 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:24:22.637 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:24:24.386 [ApplicationImpl pooled thread 1519] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:24:24.386 [ApplicationImpl pooled thread 1519] INFO  com.browserstack.utils.Helpers - null
+16:24:24.389 [ApplicationImpl pooled thread 1519] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:24:24.389 [ApplicationImpl pooled thread 1519] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:24:24.389 [ApplicationImpl pooled thread 1519] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:26:27.171 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:26:27.171 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:26:28.165 [ApplicationImpl pooled thread 1523] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:26:28.165 [ApplicationImpl pooled thread 1523] INFO  com.browserstack.utils.Helpers - null
+16:26:28.172 [ApplicationImpl pooled thread 1523] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:26:28.172 [ApplicationImpl pooled thread 1523] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:26:28.172 [ApplicationImpl pooled thread 1523] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:48:52.902 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:48:52.902 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:48:56.586 [ApplicationImpl pooled thread 1531] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:48:56.587 [ApplicationImpl pooled thread 1531] INFO  com.browserstack.utils.Helpers - null
+16:48:56.598 [ApplicationImpl pooled thread 1531] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:48:56.598 [ApplicationImpl pooled thread 1531] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:48:56.599 [ApplicationImpl pooled thread 1531] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:52:25.893 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:52:25.893 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:52:28.621 [ApplicationImpl pooled thread 1535] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:52:28.621 [ApplicationImpl pooled thread 1535] INFO  com.browserstack.utils.Helpers - null
+16:52:28.631 [ApplicationImpl pooled thread 1535] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:52:28.631 [ApplicationImpl pooled thread 1535] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:52:28.631 [ApplicationImpl pooled thread 1535] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:55:25.725 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:55:25.726 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:55:28.461 [ApplicationImpl pooled thread 1535] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:55:28.461 [ApplicationImpl pooled thread 1535] INFO  com.browserstack.utils.Helpers - null
+16:55:28.464 [ApplicationImpl pooled thread 1535] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:55:28.465 [ApplicationImpl pooled thread 1535] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:55:28.465 [ApplicationImpl pooled thread 1535] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:58:35.090 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:58:35.091 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:58:37.152 [ApplicationImpl pooled thread 1542] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:58:37.152 [ApplicationImpl pooled thread 1542] INFO  com.browserstack.utils.Helpers - null
+16:58:37.157 [ApplicationImpl pooled thread 1542] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:58:37.157 [ApplicationImpl pooled thread 1542] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:58:37.157 [ApplicationImpl pooled thread 1542] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+17:07:27.725 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:07:27.726 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:07:30.590 [ApplicationImpl pooled thread 1544] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:07:30.590 [ApplicationImpl pooled thread 1544] INFO  com.browserstack.utils.Helpers - null
+17:07:30.591 [ApplicationImpl pooled thread 1544] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:07:30.591 [ApplicationImpl pooled thread 1544] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:07:30.591 [ApplicationImpl pooled thread 1544] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+17:08:52.083 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:08:52.083 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:08:53.683 [ApplicationImpl pooled thread 1542] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:08:53.683 [ApplicationImpl pooled thread 1542] INFO  com.browserstack.utils.Helpers - null
+17:08:53.688 [ApplicationImpl pooled thread 1542] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:08:53.688 [ApplicationImpl pooled thread 1542] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:08:53.688 [ApplicationImpl pooled thread 1542] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+17:10:52.312 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:10:52.312 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:10:53.488 [ApplicationImpl pooled thread 1542] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:10:53.488 [ApplicationImpl pooled thread 1542] INFO  com.browserstack.utils.Helpers - null
+17:10:53.489 [ApplicationImpl pooled thread 1542] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:10:53.489 [ApplicationImpl pooled thread 1542] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:10:53.489 [ApplicationImpl pooled thread 1542] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+17:15:22.143 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:15:22.145 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:15:25.050 [ApplicationImpl pooled thread 1555] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:15:25.051 [ApplicationImpl pooled thread 1555] INFO  com.browserstack.utils.Helpers - null
+17:15:25.053 [ApplicationImpl pooled thread 1555] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:15:25.053 [ApplicationImpl pooled thread 1555] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:15:25.053 [ApplicationImpl pooled thread 1555] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+17:17:43.104 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:17:43.104 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:17:45.083 [ApplicationImpl pooled thread 1555] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:17:45.083 [ApplicationImpl pooled thread 1555] INFO  com.browserstack.utils.Helpers - null
+17:17:45.084 [ApplicationImpl pooled thread 1555] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:17:45.084 [ApplicationImpl pooled thread 1555] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:17:45.084 [ApplicationImpl pooled thread 1555] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+17:18:48.299 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:18:48.301 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:18:50.555 [ApplicationImpl pooled thread 1557] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:18:50.555 [ApplicationImpl pooled thread 1557] INFO  com.browserstack.utils.Helpers - null
+17:18:50.556 [ApplicationImpl pooled thread 1557] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:18:50.556 [ApplicationImpl pooled thread 1557] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:18:50.556 [ApplicationImpl pooled thread 1557] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+17:23:10.195 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:23:10.195 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:23:12.344 [ApplicationImpl pooled thread 1562] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:23:12.344 [ApplicationImpl pooled thread 1562] INFO  com.browserstack.utils.Helpers - null
+17:23:12.346 [ApplicationImpl pooled thread 1562] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:23:12.346 [ApplicationImpl pooled thread 1562] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:23:12.346 [ApplicationImpl pooled thread 1562] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+09:58:03.898 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+09:58:03.899 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+09:58:06.707 [ApplicationImpl pooled thread 1588] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+09:58:06.708 [ApplicationImpl pooled thread 1588] INFO  com.browserstack.utils.Helpers - null
+09:58:06.725 [ApplicationImpl pooled thread 1588] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+09:58:06.725 [ApplicationImpl pooled thread 1588] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+09:58:06.725 [ApplicationImpl pooled thread 1588] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+10:02:29.768 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+10:02:29.769 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+10:02:32.304 [ApplicationImpl pooled thread 1594] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+10:02:32.305 [ApplicationImpl pooled thread 1594] INFO  com.browserstack.utils.Helpers - null
+10:02:32.308 [ApplicationImpl pooled thread 1594] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+10:02:32.308 [ApplicationImpl pooled thread 1594] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+10:02:32.308 [ApplicationImpl pooled thread 1594] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:06:18.906 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:06:18.906 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:06:23.428 [ApplicationImpl pooled thread 1635] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:06:23.428 [ApplicationImpl pooled thread 1635] INFO  com.browserstack.utils.Helpers - null
+12:06:23.456 [ApplicationImpl pooled thread 1635] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:06:23.456 [ApplicationImpl pooled thread 1635] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:06:23.456 [ApplicationImpl pooled thread 1635] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:09:57.784 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:09:57.785 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:10:00.645 [ApplicationImpl pooled thread 1643] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:10:00.645 [ApplicationImpl pooled thread 1643] INFO  com.browserstack.utils.Helpers - null
+12:10:00.646 [ApplicationImpl pooled thread 1643] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:10:00.646 [ApplicationImpl pooled thread 1643] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:10:00.646 [ApplicationImpl pooled thread 1643] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:24:31.350 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:24:31.350 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:24:37.022 [ApplicationImpl pooled thread 1658] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:24:37.024 [ApplicationImpl pooled thread 1658] INFO  com.browserstack.utils.Helpers - null
+12:24:37.033 [ApplicationImpl pooled thread 1658] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:24:37.033 [ApplicationImpl pooled thread 1658] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:24:37.033 [ApplicationImpl pooled thread 1658] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+12:37:09.750 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+12:37:09.750 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+12:37:15.461 [ApplicationImpl pooled thread 1666] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+12:37:15.462 [ApplicationImpl pooled thread 1666] INFO  com.browserstack.utils.Helpers - null
+12:37:15.485 [ApplicationImpl pooled thread 1666] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:37:15.485 [ApplicationImpl pooled thread 1666] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+12:37:15.485 [ApplicationImpl pooled thread 1666] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+15:20:12.914 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:20:12.914 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:20:27.276 [ApplicationImpl pooled thread 1781] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:20:27.280 [ApplicationImpl pooled thread 1781] INFO  com.browserstack.utils.Helpers - null
+15:20:27.321 [ApplicationImpl pooled thread 1781] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+15:20:27.324 [ApplicationImpl pooled thread 1781] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+15:20:27.324 [ApplicationImpl pooled thread 1781] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+15:32:52.502 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:32:52.503 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:32:54.314 [ApplicationImpl pooled thread 1793] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:32:54.314 [ApplicationImpl pooled thread 1793] INFO  com.browserstack.utils.Helpers - null
+15:32:54.315 [ApplicationImpl pooled thread 1793] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+15:32:54.315 [ApplicationImpl pooled thread 1793] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+15:32:54.315 [ApplicationImpl pooled thread 1793] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+15:37:10.695 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:37:10.703 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:37:16.217 [ApplicationImpl pooled thread 1802] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:37:16.218 [ApplicationImpl pooled thread 1802] INFO  com.browserstack.utils.Helpers - null
+15:37:16.219 [ApplicationImpl pooled thread 1802] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+15:37:16.219 [ApplicationImpl pooled thread 1802] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+15:37:16.219 [ApplicationImpl pooled thread 1802] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:20:02.096 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:20:02.096 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:20:04.533 [ApplicationImpl pooled thread 1820] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:20:04.533 [ApplicationImpl pooled thread 1820] INFO  com.browserstack.utils.Helpers - null
+16:20:04.534 [ApplicationImpl pooled thread 1820] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:20:04.534 [ApplicationImpl pooled thread 1820] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:20:04.534 [ApplicationImpl pooled thread 1820] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:23:19.174 [AWT-EventQueue-0] INFO  c.b.actions.DisableBrowserStack - Setting disable browserstack run update
+16:23:19.183 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:23:19.183 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:23:19.196 [AWT-EventQueue-0] INFO  c.b.actions.EnableBrowserStack - Setting enable browserstack run update
+16:23:19.197 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:23:19.197 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:57:50.911 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:57:50.915 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:59:14.704 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:59:14.705 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:59:30.364 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:59:30.364 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:59:31.487 [ApplicationImpl pooled thread 58] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:59:31.487 [ApplicationImpl pooled thread 58] INFO  com.browserstack.utils.Helpers - null
+15:59:31.488 [ApplicationImpl pooled thread 58] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+15:59:31.488 [ApplicationImpl pooled thread 58] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+15:59:31.488 [ApplicationImpl pooled thread 58] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:00:37.274 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:00:37.275 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:00:38.120 [ApplicationImpl pooled thread 55] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:00:38.120 [ApplicationImpl pooled thread 55] INFO  com.browserstack.utils.Helpers - null
+16:00:38.122 [ApplicationImpl pooled thread 55] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:00:38.123 [ApplicationImpl pooled thread 55] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:00:38.123 [ApplicationImpl pooled thread 55] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:11:39.205 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:11:39.205 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:14:55.258 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:14:55.258 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:15:22.396 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:15:22.396 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:16:07.199 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:16:07.199 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:16:28.658 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:16:28.658 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:16:41.396 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:16:41.396 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:17:03.323 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:17:03.324 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:17:41.736 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:17:41.737 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:18:12.257 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:18:12.257 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:18:42.393 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:18:42.393 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:18:43.321 [ApplicationImpl pooled thread 87] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:18:43.321 [ApplicationImpl pooled thread 87] INFO  com.browserstack.utils.Helpers - null
+16:18:43.322 [ApplicationImpl pooled thread 87] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:18:43.322 [ApplicationImpl pooled thread 87] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:18:43.322 [ApplicationImpl pooled thread 87] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:24:13.642 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:24:13.643 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:24:15.358 [ApplicationImpl pooled thread 97] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:24:15.358 [ApplicationImpl pooled thread 97] INFO  com.browserstack.utils.Helpers - null
+16:24:15.359 [ApplicationImpl pooled thread 97] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:24:15.359 [ApplicationImpl pooled thread 97] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:24:15.359 [ApplicationImpl pooled thread 97] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:28:17.502 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:28:17.503 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:28:18.642 [ApplicationImpl pooled thread 101] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:28:18.642 [ApplicationImpl pooled thread 101] INFO  com.browserstack.utils.Helpers - null
+16:28:18.643 [ApplicationImpl pooled thread 101] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:28:18.644 [ApplicationImpl pooled thread 101] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:28:18.644 [ApplicationImpl pooled thread 101] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:53:52.431 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:53:52.431 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:53:55.746 [ApplicationImpl pooled thread 118] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:53:55.747 [ApplicationImpl pooled thread 118] INFO  com.browserstack.utils.Helpers - null
+16:53:55.750 [ApplicationImpl pooled thread 118] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:53:55.751 [ApplicationImpl pooled thread 118] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:53:55.751 [ApplicationImpl pooled thread 118] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:56:01.382 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:56:01.382 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:56:02.446 [ApplicationImpl pooled thread 118] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:56:02.446 [ApplicationImpl pooled thread 118] INFO  com.browserstack.utils.Helpers - null
+16:56:02.447 [ApplicationImpl pooled thread 118] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:56:02.447 [ApplicationImpl pooled thread 118] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:56:02.447 [ApplicationImpl pooled thread 118] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+16:59:20.269 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+16:59:20.269 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+16:59:21.085 [ApplicationImpl pooled thread 127] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+16:59:21.085 [ApplicationImpl pooled thread 127] INFO  com.browserstack.utils.Helpers - null
+16:59:21.086 [ApplicationImpl pooled thread 127] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:59:21.086 [ApplicationImpl pooled thread 127] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+16:59:21.086 [ApplicationImpl pooled thread 127] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+17:01:27.916 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:01:27.916 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:01:28.959 [ApplicationImpl pooled thread 127] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:01:28.960 [ApplicationImpl pooled thread 127] INFO  com.browserstack.utils.Helpers - null
+17:01:28.961 [ApplicationImpl pooled thread 127] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:01:28.961 [ApplicationImpl pooled thread 127] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:01:28.961 [ApplicationImpl pooled thread 127] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+17:07:52.433 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:07:52.433 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:07:54.912 [ApplicationImpl pooled thread 127] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:07:54.912 [ApplicationImpl pooled thread 127] INFO  com.browserstack.utils.Helpers - null
+17:07:54.915 [ApplicationImpl pooled thread 127] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:07:54.916 [ApplicationImpl pooled thread 127] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:07:54.916 [ApplicationImpl pooled thread 127] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+17:13:09.913 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:13:09.913 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:13:11.486 [ApplicationImpl pooled thread 141] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:13:11.486 [ApplicationImpl pooled thread 141] INFO  com.browserstack.utils.Helpers - null
+17:13:11.490 [ApplicationImpl pooled thread 141] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:13:11.490 [ApplicationImpl pooled thread 141] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:13:11.490 [ApplicationImpl pooled thread 141] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+17:17:45.376 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+17:17:45.376 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+17:17:46.487 [ApplicationImpl pooled thread 144] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+17:17:46.487 [ApplicationImpl pooled thread 144] INFO  com.browserstack.utils.Helpers - null
+17:17:46.489 [ApplicationImpl pooled thread 144] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:17:46.489 [ApplicationImpl pooled thread 144] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.3/449f18c7af609578d86c74e92b4749067a7693f1/browserstack-java-sdk-1.32.3.jar
+17:17:46.489 [ApplicationImpl pooled thread 144] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
+15:17:04.675 [AWT-EventQueue-0] INFO  c.b.l.BrowserStackRunExtension - gradle
+15:17:04.676 [AWT-EventQueue-0] INFO  com.browserstack.utils.Helpers - null
+15:17:06.705 [ApplicationImpl pooled thread 707] INFO  c.b.l.BrowserStackRunExtension - cucumber java
+15:17:06.705 [ApplicationImpl pooled thread 707] INFO  com.browserstack.utils.Helpers - null
+15:17:06.706 [ApplicationImpl pooled thread 707] INFO  com.browserstack.utils.Helpers - /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.8/7ed01943686ad533c12fd5803a0f74a37540a12b/browserstack-java-sdk-1.32.8.jar
+15:17:06.706 [ApplicationImpl pooled thread 707] INFO  c.b.l.BrowserStackRunExtension - Agent path: /Users/jonathanpineda/.gradle/caches/modules-2/files-2.1/com.browserstack/browserstack-java-sdk/1.32.8/7ed01943686ad533c12fd5803a0f74a37540a12b/browserstack-java-sdk-1.32.8.jar
+15:17:06.706 [ApplicationImpl pooled thread 707] INFO  c.b.l.BrowserStackRunExtension - Plugin version: v1.1.4
